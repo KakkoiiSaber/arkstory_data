@@ -140,7 +140,7 @@ def extract(base, row, wanted, state):
                     out = buf.getvalue()
                 emitted.add(item.m_Name.lower())
                 for key in keys:
-                    publish(key, out, name, state)
+                    publish(key, out, re.sub(r"\.[0-9a-fA-F]{6}(?=\.ab$)", "", name), state)
 
 
 def main():
@@ -148,7 +148,13 @@ def main():
     previous = json.loads(manifest.read_bytes()) if manifest.exists() else {}
     version = fetch(VERSION).json()["resVersion"]
     base = CDN + version + "/"
-    rows = {r["name"]: r for r in fetch(base + "hot_update_list.json").json()["abInfos"]}
+    rows = {}
+    for row in fetch(base + "hot_update_list.json").json()["abInfos"]:
+        # CN 2.8 includes a six-digit hex suffix in the transport filename.
+        logical = re.sub(r"\.[0-9a-fA-F]{6}(?=\.ab$)", "", row["name"])
+        if logical in rows:
+            raise ValueError(f"Ambiguous bundle name: {logical}")
+        rows[logical] = row
     images, tracks, paths = wants()
     groups = defaultdict(lambda: defaultdict(list))
     external = {}
