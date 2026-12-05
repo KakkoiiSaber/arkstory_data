@@ -459,6 +459,14 @@
       "detail": "stories/act55side.json"
     },
     {
+      "id": "act56side",
+      "name": "星星不愿入睡",
+      "type": "ACTIVITY_STORY",
+      "startTime": "2026-12",
+      "kvImageId": "kv_stars_dont_sleep.png",
+      "detail": "stories/act56side.json"
+    },
+    {
       "id": "act4d0",
       "name": "战地秘闻",
       "type": "MINI_STORY",

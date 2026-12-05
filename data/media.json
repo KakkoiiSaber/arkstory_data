@@ -1,9 +1,9 @@
 {
-  "version": "26-11-13-06-37-23-89286612",
-  "extractor": "ad05780b6f0f3a4ef092d37b8778a1b5f9b40403e55d917aa55fc6a931dd27d1",
+  "version": "26-11-27-15-06-12-14016618",
+  "extractor": "9e03b7916e8e3fa654c6b6674f185fc6e2fa2f7f74f8197d7063a7f698227578",
   "bundles": {
     "spritepack/mixstory_kv_sprites_2.ab": [
-      "6a5b52bf354352c5f6e788bdd0664584",
+      "7d35eeb565d8fd8a9d996c8318f3ccaa",
       [
         "kv_a_death_in_chunfen.png",
         "kv_a_kazdelian_rescue.png",
@@ -67,6 +67,7 @@
         "kv_seperated_hearts.png",
         "kv_shatterpoint.png",
         "kv_so_long_adele.png",
+        "kv_stars_dont_sleep.png",
         "kv_stinging_shock.png",
         "kv_stories_of_afternoon.png",
         "kv_stormwatch.png",
@@ -158,6 +159,7 @@
         "kv_seperated_hearts.png",
         "kv_shatterpoint.png",
         "kv_so_long_adele.png",
+        "kv_stars_dont_sleep.png",
         "kv_stinging_shock.png",
         "kv_stories_of_afternoon.png",
         "kv_stormwatch.png",
@@ -249,6 +251,7 @@
         "kv_seperated_hearts.png",
         "kv_shatterpoint.png",
         "kv_so_long_adele.png",
+        "kv_stars_dont_sleep.png",
         "kv_stinging_shock.png",
         "kv_stories_of_afternoon.png",
         "kv_stormwatch.png",
@@ -276,7 +279,7 @@
       ]
     ],
     "spritepack/mixstory_title_sprites_0.ab": [
-      "45d74765df75cd27c204d1afcb78e5fc",
+      "8cfefdd75b775c7dec0e42e87e875a28",
       [
         "title_a_death_in_chunfen.png",
         "title_a_kazdelian_rescue.png",
@@ -340,6 +343,7 @@
         "title_seperated_hearts.png",
         "title_shatterpoint.png",
         "title_so_long_adele.png",
+        "title_stars_dont_sleep.png",
         "title_stinging_shock.png",
         "title_stories_of_afternoon.png",
         "title_stormwatch.png",
@@ -432,6 +436,7 @@
         "storybg_seperated_hearts.png",
         "storybg_shatterpoint.png",
         "storybg_so_long_adele.png",
+        "storybg_stars_dont_sleep.png",
         "storybg_stinging_shock.png",
         "storybg_stories_of_afternoon.png",
         "storybg_stormwatch.png",
@@ -524,6 +529,7 @@
         "storybg_seperated_hearts.png",
         "storybg_shatterpoint.png",
         "storybg_so_long_adele.png",
+        "storybg_stars_dont_sleep.png",
         "storybg_stinging_shock.png",
         "storybg_stories_of_afternoon.png",
         "storybg_stormwatch.png",
@@ -616,6 +622,7 @@
         "storybg_seperated_hearts.png",
         "storybg_shatterpoint.png",
         "storybg_so_long_adele.png",
+        "storybg_stars_dont_sleep.png",
         "storybg_stinging_shock.png",
         "storybg_stories_of_afternoon.png",
         "storybg_stormwatch.png",
@@ -643,7 +650,7 @@
       ]
     ],
     "spritepack/mixstory_retro_bkg_sprites_5.ab": [
-      "34a952cb55f90b190ee3c332a8423fa0",
+      "2b85d3070324d0feaeb6e648aec195e7",
       [
         "storybg_a_death_in_chunfen.png",
         "storybg_a_kazdelian_rescue.png",
@@ -708,6 +715,7 @@
         "storybg_seperated_hearts.png",
         "storybg_shatterpoint.png",
         "storybg_so_long_adele.png",
+        "storybg_stars_dont_sleep.png",
         "storybg_stinging_shock.png",
         "storybg_stories_of_afternoon.png",
         "storybg_stormwatch.png",
@@ -800,6 +808,7 @@
         "storybg_seperated_hearts.png",
         "storybg_shatterpoint.png",
         "storybg_so_long_adele.png",
+        "storybg_stars_dont_sleep.png",
         "storybg_stinging_shock.png",
         "storybg_stories_of_afternoon.png",
         "storybg_stormwatch.png",
@@ -892,6 +901,7 @@
         "storybg_seperated_hearts.png",
         "storybg_shatterpoint.png",
         "storybg_so_long_adele.png",
+        "storybg_stars_dont_sleep.png",
         "storybg_stinging_shock.png",
         "storybg_stories_of_afternoon.png",
         "storybg_stormwatch.png",
@@ -1279,6 +1289,13 @@
       "0ba0b1500b91b50fd5d2cf8064e6101b",
       [
         "https://torappu.prts.wiki/assets/audio/music/act55side/m_sys1_act55side_loop.mp3"
+      ]
+    ],
+    "audio/sound_beta_2/music/act56side/m_sys_act56side.ab": [
+      "e91f2c0e6cf0c148cbdff0a0bb94855b",
+      [
+        "audio/sound_beta_2/music/act56side/m_sys_act56side_intro.mp3",
+        "audio/sound_beta_2/music/act56side/m_sys_act56side_loop.mp3"
       ]
     ],
     "audio/sound_beta_2/music/beta2_180603/m_sys_tech.ab": [
@@ -2098,6 +2115,18 @@
       "bytes": 3545591,
       "source": "audio/sound_beta_2/music/act52side/m_sys_act52side.ab"
     },
+    "audio/sound_beta_2/music/act56side/m_sys_act56side_intro.mp3": {
+      "path": "media/act56side-星星不愿入睡/bgm-intro.mp3",
+      "sha256": "1a5dea23659d22609b2b4bd7e7513d924b9e9fcf577191c26e58f30f57b2090d",
+      "bytes": 338173,
+      "source": "audio/sound_beta_2/music/act56side/m_sys_act56side.ab"
+    },
+    "audio/sound_beta_2/music/act56side/m_sys_act56side_loop.mp3": {
+      "path": "media/act56side-星星不愿入睡/bgm-loop.mp3",
+      "sha256": "8e7ae078f7ba8d95f4c8e38cf178480f5c60b3ef8c35d831fa506c994075cf1f",
+      "bytes": 3256364,
+      "source": "audio/sound_beta_2/music/act56side/m_sys_act56side.ab"
+    },
     "audio/sound_beta_2/music/act5d0/m_sys_penguinlogistics_intro.mp3": {
       "path": "media/act5d0-喧闹法则/bgm-intro.mp3",
       "sha256": "56ca90f86690ef12ca3f09123512399a693490fa2368964a455fcd965482c768",
@@ -2896,6 +2925,12 @@
       "bytes": 472026,
       "source": "spritepack/mixstory_kv_sprites_1.ab"
     },
+    "kv_stars_dont_sleep.png": {
+      "path": "media/act56side-星星不愿入睡/cover.png",
+      "sha256": "e7735d344cab8ef2c60290bed501dd16f57eb8656c3cd7fbb684e07154aca813",
+      "bytes": 461944,
+      "source": "spritepack/mixstory_kv_sprites_2.ab"
+    },
     "kv_stinging_shock.png": {
       "path": "media/main_3-二次呼吸/cover.png",
       "sha256": "6f71cd18dda05519da260dc23fc06f87d3f6c5c8474ebb6f5380f1ab1657fc67",
@@ -3418,6 +3453,12 @@
       "bytes": 1472045,
       "source": "spritepack/mixstory_retro_bkg_sprites_2.ab"
     },
+    "storybg_stars_dont_sleep.png": {
+      "path": "media/act56side-星星不愿入睡/background.png",
+      "sha256": "f1314e9fb7528e8ca306682d665f8e62fe248d092c22936ec649a24e0424f5eb",
+      "bytes": 1524424,
+      "source": "spritepack/mixstory_retro_bkg_sprites_5.ab"
+    },
     "storybg_stinging_shock.png": {
       "path": "media/main_3-二次呼吸/background.png",
       "sha256": "23aca29f95ded68a7123fe0906ef016d66a85f5a5fb0edf062e49c609f651c73",
@@ -3932,6 +3973,12 @@
       "path": "media/act27side-火山旅梦/title.png",
       "sha256": "026e158a8ee400812d463d3271a24459c950f948eaa18223fe284ffdddb17af6",
       "bytes": 125063,
+      "source": "spritepack/mixstory_title_sprites_0.ab"
+    },
+    "title_stars_dont_sleep.png": {
+      "path": "media/act56side-星星不愿入睡/title.png",
+      "sha256": "d4cd7a56aa3612dc9152cb6db574d7d74d80a324f798b1992e8028c019af880e",
+      "bytes": 142319,
       "source": "spritepack/mixstory_title_sprites_0.ab"
     },
     "title_stinging_shock.png": {

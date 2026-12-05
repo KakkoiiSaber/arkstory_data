@@ -1,0 +1,173 @@
+{
+  "id": "act56side",
+  "name": "星星不愿入睡",
+  "desc": "离经叛道的小仙女愤然出走，寻找遗失之物\n旧伤未愈的城市中，玻璃的仿制品明灭闪烁\n梦中友人的一次邀约，唤醒遥远昔日的记忆\n照不到阳光的地下深处，藏着孩子们的秘密\n魔法的倒计时走到尽头，引路人也束手无策\n怯懦的梦想家埋葬了旧梦，坠入无眠的深渊\n名为现实的怪物前，只有童话对它爱答不理",
+  "gameMusicId": "music_3in1bg_act56side",
+  "gameMusicName": null,
+  "backgroundId": "storybg_stars_dont_sleep.png",
+  "infoUnlockDatas": [
+    {
+      "storyId": "act56side_level_act56side_st01",
+      "storyCode": "DS-ST-1",
+      "storyName": "童话伊始",
+      "storyDesc": "莫菲丝因失去“心”而无法离开梦城堡，只能终日沉溺梦中，可她终究厌倦了这种生活。在梦中好友露希拉的鼓励下，她决心试着改变。",
+      "storyTxt": "activities/act56side/level_act56side_st01.txt",
+      "avgTag": "幕间"
+    },
+    {
+      "storyId": "act56side_level_act56side_01_beg",
+      "storyCode": "DS-1",
+      "storyName": "小仙女",
+      "storyDesc": "莫菲丝凭梦城堡前任主人的帮助暂离城堡，随引路人罗兰前往伦蒂尼姆——为寻找丢失的“心”，也为证明自己早已是了不起的小仙女。",
+      "storyTxt": "activities/act56side/level_act56side_01_beg.txt",
+      "avgTag": "行动前"
+    },
+    {
+      "storyId": "act56side_level_act56side_01_end",
+      "storyCode": "DS-1",
+      "storyName": "小仙女",
+      "storyDesc": "硝烟散去，战争给这座城市留下的伤口却仍在作痛，有时孩子们需要的只是一个能遗忘所有烦恼的忘忧乡。",
+      "storyTxt": "activities/act56side/level_act56side_01_end.txt",
+      "avgTag": "行动后"
+    },
+    {
+      "storyId": "act56side_level_act56side_st02",
+      "storyCode": "DS-ST-2",
+      "storyName": "遗失的心",
+      "storyDesc": "莫菲丝的到来让女孩梅维解除了和父母间的隔阂，然而小仙女本人却对自己的家人毫无印象。她的“心”也许就藏在遗失的过往中。",
+      "storyTxt": "activities/act56side/level_act56side_st02.txt",
+      "avgTag": "幕间"
+    },
+    {
+      "storyId": "act56side_level_act56side_02_beg",
+      "storyCode": "DS-2",
+      "storyName": "藏宝屋",
+      "storyDesc": "莫菲丝在露希拉的梦中发现了自己身世的线索，然而对方却封闭了梦境，不再与她相见。恼火的莫菲丝决定掘地三尺也要找到露希拉。",
+      "storyTxt": "activities/act56side/level_act56side_02_beg.txt",
+      "avgTag": "行动前"
+    },
+    {
+      "storyId": "act56side_level_act56side_02_end",
+      "storyCode": "DS-2",
+      "storyName": "藏宝屋",
+      "storyDesc": "一群动物被窝藏在伦蒂尼姆地下，这座不为人知的动物园是独属于孩子们的秘密。在这里，莫菲丝意外发现了指向露希拉的线索。",
+      "storyTxt": "activities/act56side/level_act56side_02_end.txt",
+      "avgTag": "行动后"
+    },
+    {
+      "storyId": "act56side_level_act56side_03_beg",
+      "storyCode": "DS-3",
+      "storyName": "兔子洞",
+      "storyDesc": "躲藏在伦蒂尼姆地下的动物们与梦境中“忘忧乡”居民间奇妙的联系，让莫菲丝始料未及。她因此确信这座地下动物园另有隐情。",
+      "storyTxt": "activities/act56side/level_act56side_03_beg.txt",
+      "avgTag": "行动前"
+    },
+    {
+      "storyId": "act56side_level_act56side_03_end",
+      "storyCode": "DS-3",
+      "storyName": "兔子洞",
+      "storyDesc": "原伦蒂尼姆动物园的一名饲养员才是最初建立地下动物园的人。但当危机逐渐逼近这座乐园时，这个“大人”似乎同样束手无策。",
+      "storyTxt": "activities/act56side/level_act56side_03_end.txt",
+      "avgTag": "行动后"
+    },
+    {
+      "storyId": "act56side_level_act56side_04_beg",
+      "storyCode": "DS-4",
+      "storyName": "忘忧乡",
+      "storyDesc": "梅维希望为莫菲丝分忧，在她天真的小脑袋瓜里，她坚信地下动物园的动物们来自莫菲丝为她打造的那个梦境中的“忘忧乡”。",
+      "storyTxt": "activities/act56side/level_act56side_04_beg.txt",
+      "avgTag": "行动前"
+    },
+    {
+      "storyId": "act56side_level_act56side_04_end",
+      "storyCode": "DS-4",
+      "storyName": "忘忧乡",
+      "storyDesc": "莫菲丝让漆黑的隧道变成梦幻的原野，带领孩子们开展不可思议的大冒险——直到一名不速之客闯入。",
+      "storyTxt": "activities/act56side/level_act56side_04_end.txt",
+      "avgTag": "行动后"
+    },
+    {
+      "storyId": "act56side_level_act56side_05_beg",
+      "storyCode": "DS-5",
+      "storyName": "告别日",
+      "storyDesc": "孩子们得知有一个邪恶的巫婆躲藏在地下，正是她将动物们赶出了家园。在莫菲丝的号召下，孩子们决心为动物朋友们夺回家园。",
+      "storyTxt": "activities/act56side/level_act56side_05_beg.txt",
+      "avgTag": "行动前"
+    },
+    {
+      "storyId": "act56side_level_act56side_05_end",
+      "storyCode": "DS-5",
+      "storyName": "告别日",
+      "storyDesc": "原来，这场冒险源自原饲养员奥帕尔的请求。她请求莫菲丝在地下动物园消失前，为孩子们和动物们最后造一场梦作为告别。",
+      "storyTxt": "activities/act56side/level_act56side_05_end.txt",
+      "avgTag": "行动后"
+    },
+    {
+      "storyId": "act56side_level_act56side_06_beg",
+      "storyCode": "DS-6",
+      "storyName": "旧回忆",
+      "storyDesc": "莫菲丝不知该如何面对失落的孩子们。在奥帕尔的带领下，莫菲丝来到了藏在记忆角落中的旧居——她坚信那里曾是她的“家”。",
+      "storyTxt": "activities/act56side/level_act56side_06_beg.txt",
+      "avgTag": "行动前"
+    },
+    {
+      "storyId": "act56side_level_act56side_06_end",
+      "storyCode": "DS-6",
+      "storyName": "旧回忆",
+      "storyDesc": "莫菲丝找回了过去的记忆，但遗憾的是那里并没有任何她所期待的美好存在。“现实”一如她预想般无趣，她本不该为此失望或受伤——本该如此的。",
+      "storyTxt": "activities/act56side/level_act56side_06_end.txt",
+      "avgTag": "行动后"
+    },
+    {
+      "storyId": "act56side_level_act56side_07_beg",
+      "storyCode": "DS-7",
+      "storyName": "冒险记",
+      "storyDesc": "孩子们出现在彷徨失措的莫菲丝面前，他们说：“走吧！我们去打倒邪恶巫婆，这样一来，一切就都会解决了。”",
+      "storyTxt": "activities/act56side/level_act56side_07_beg.txt",
+      "avgTag": "行动前"
+    },
+    {
+      "storyId": "act56side_level_act56side_07_end",
+      "storyCode": "DS-7",
+      "storyName": "冒险记",
+      "storyDesc": "孩子们向莫菲丝诉说了他们天马行空的计划，莫菲丝意识到，正是自己让他们混淆了梦境与现实。",
+      "storyTxt": "activities/act56side/level_act56side_07_end.txt",
+      "avgTag": "行动后"
+    },
+    {
+      "storyId": "act56side_level_act56side_08_beg",
+      "storyCode": "DS-8",
+      "storyName": "奇妙夜",
+      "storyDesc": "莫菲丝最终决定和孩子们共同执行这场“动物营救大作战”。他们飞越伦蒂尼姆的街道，“邪恶的巫婆”如约现身。",
+      "storyTxt": "activities/act56side/level_act56side_08_beg.txt",
+      "avgTag": "行动前"
+    },
+    {
+      "storyId": "act56side_level_act56side_08_end",
+      "storyCode": "DS-8",
+      "storyName": "奇妙夜",
+      "storyDesc": "孩子们和动物朋友们一起击败了“邪恶的巫婆”，城外等待着他们的是莫菲丝梦中的友人露希拉。在向众人作别后，她带领动物们踏上了前往忘忧乡的旅途。",
+      "storyTxt": "activities/act56side/level_act56side_08_end.txt",
+      "avgTag": "行动后"
+    },
+    {
+      "storyId": "act56side_level_act56side_st03",
+      "storyCode": "DS-ST-3",
+      "storyName": "天明以后",
+      "storyDesc": "那个不可思议的夜晚就像这座城市的一场梦。梦醒之后，似乎一切照旧，但似乎又有什么悄然改变了。",
+      "storyTxt": "activities/act56side/level_act56side_st03.txt",
+      "avgTag": "幕间"
+    }
+  ],
+  "kvImageId": "kv_stars_dont_sleep.png",
+  "titleImageId": "title_stars_dont_sleep.png",
+  "audio": {
+    "intro": "audio/sound_beta_2/music/act56side/m_sys_act56side_intro.mp3",
+    "loop": "audio/sound_beta_2/music/act56side/m_sys_act56side_loop.mp3",
+    "volume": 1.0,
+    "crossfade": 1.0,
+    "delay": 0.0,
+    "fadeStyleId": null,
+    "name": "sys.ON_ACTIVITY_LOADED.act56side"
+  }
+}
